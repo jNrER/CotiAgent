@@ -1,0 +1,42 @@
+﻿id_oferta,proveedor,producto,marca,modelo,stock_reportado,precio_unitario,entrega_dias,fecha_actualizacion,vigencia_dias
+P001,FerrePro,Rotomartillo,Makita,HR2470,20,650.0,3,2026-08-26,7
+P002,ToolMarket,Rotomartillo,Makita,HR2470,10,630.0,5,2026-08-10,7
+P003,ConstruMax,Rotomartillo,Bosch,GBH 2-26 DRE,15,620.0,4,2026-08-27,7
+P004,ProObra,Taladro percutor,Bosch,GSB 13 RE,30,435.0,2,2026-08-25,10
+P005,FerrePro,Taladro percutor,Bosch,GSB 13 RE,12,445.0,1,2026-08-24,7
+P006,ToolMarket,Taladro inalámbrico,Bosch,GSR 120-LI,18,495.0,4,2026-08-23,7
+P007,ConstruMax,Taladro inalámbrico,Makita,DF333DWYE,14,510.0,3,2026-08-27,7
+P008,ProObra,Sierra circular,Makita,HS7600,9,585.0,2,2026-08-26,7
+P009,FerrePro,Sierra circular,Bosch,GKS 190,7,610.0,3,2026-08-20,7
+P010,ToolMarket,Martillo demoledor,DeWalt,D25901K,5,2320.0,5,2026-08-25,5
+P011,ConstruMax,Martillo demoledor,Bosch,GSH 11 E,4,2250.0,6,2026-08-14,7
+P012,ProObra,Atornillador inalámbrico,Milwaukee,M18 FID2,12,850.0,3,2026-08-27,7
+P013,FerrePro,Lijadora orbital,Bosch,GEX 125-1 AE,15,440.0,2,2026-08-25,7
+P014,ToolMarket,Nivel láser,Bosch,GLL 3-80,8,1880.0,4,2026-08-21,5
+P015,ConstruMax,Nivel láser,DeWalt,DW089K,10,1790.0,5,2026-08-27,7
+P016,ProObra,Distanciómetro láser,Leica,DISTO D2,10,910.0,3,2026-08-26,7
+P017,FerrePro,Cinta métrica 8 m,Stanley,PowerLock 8M,100,56.0,1,2026-08-27,7
+P018,ToolMarket,Alicate universal 8 pulgadas,Truper,T200-8,40,43.0,3,2026-08-24,7
+P019,ConstruMax,Llave ajustable 12 pulgadas,Bahco,8073,25,122.0,4,2026-08-20,10
+P020,ProObra,Juego de destornilladores,Stanley,STMT66672,30,88.0,2,2026-08-26,7
+P021,FerrePro,Martillo carpintero 20 oz,Truper,MCA-20,50,49.0,2,2026-08-25,7
+P022,ToolMarket,Pico con mango,Truper,TP-5M,30,80.0,4,2026-08-19,7
+P023,ConstruMax,Pala punta,Bellota,5501-3,35,72.0,3,2026-08-27,7
+P024,ProObra,Carretilla 90 L,Truper,CAT-50ND,20,395.0,4,2026-08-24,7
+P025,FerrePro,Guante anticorte nivel 5,3M,Comfort Grip CGM-GU,200,34.0,1,2026-08-27,7
+P026,ToolMarket,Guante anticorte nivel 5,Ansell,HyFlex 11-735,150,32.0,3,2026-08-26,7
+P027,ConstruMax,Casco de seguridad,3M,H-700R,100,47.0,2,2026-08-25,7
+P028,ProObra,Lente de seguridad transparente,3M,SecureFit 200,120,24.0,2,2026-08-27,7
+P029,FerrePro,Arnés de seguridad,3M,Protecta E200,25,365.0,3,2026-08-23,7
+P030,ToolMarket,Arnés de seguridad,Honeywell,Miller Titan II,20,350.0,5,2026-08-15,7
+P031,ConstruMax,Compresora 50 L,Schulz,MSV 10/50,8,1650.0,5,2026-08-25,7
+P032,ProObra,Compresora 50 L,Campbell Hausfeld,VT6290,7,1590.0,6,2026-08-26,7
+P033,FerrePro,Generador eléctrico 5.5 kW,Honda,EG6500,4,4550.0,7,2026-08-10,10
+P034,ToolMarket,Generador eléctrico 5.5 kW,Hyundai,HY7000LE,6,4190.0,5,2026-08-27,7
+P035,ConstruMax,Soldadora inverter 200 A,Lincoln Electric,PowerMIG 200,6,2050.0,4,2026-08-24,7
+P036,ProObra,Soldadora inverter 200 A,ESAB,Rogue ES 200i,8,1980.0,5,2026-08-26,7
+P037,FerrePro,Taladro de banco 16 mm,Einhell,TE-BD 550 E,5,1260.0,4,2026-08-25,7
+P038,ToolMarket,Broca SDS Plus 10 mm,Bosch,S4 10x160,200,18.5,2,2026-08-27,7
+P039,ConstruMax,Disco de corte 4.5 pulgadas,DeWalt,DW8062,300,8.2,1,2026-08-26,7
+P040,ProObra,Disco diamantado 9 pulgadas,Norton,Pro 9,150,78.0,2,2026-08-25,7
+P041,FerrePro,Disco diamantado 9 pulgadas,Bosch,Standard for Universal 9,100,74.0,3,2026-08-27,7
